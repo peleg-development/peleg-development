@@ -10,8 +10,7 @@
     - <img src="https://hatscripts.github.io/circle-flags/flags/il.svg" width="12"> Hebrew
 - ❤️ Love to learn new stuff
 - 📫 How to reach me: 
-	- Discord: [@peleg_3](https://discord.gg/CMwBDKRv4f) 
-	- E-Mail: <a href="mailto:business@tuncion.de">business@tuncion.de</a>
+	- Discord: [@peleg_3]([https://discord.gg/9AuTeZPgrX) 
 
 ### Working with
 
@@ -27,4 +26,3 @@
 <img alt="Top Langs" width="750" src="https://wakatime.com/share/@eb459c2b-633a-457c-b55a-884c1ccbb35c/af7c5975-c430-4906-870f-533b0dd20d7a.svg">
 
 ![GitHub Diagram](https://github-readme-activity-graph.vercel.app/graph?username=peleg-development&theme=react-dark&hide_border=true&color=BDDFFF&line=6E93B5&point=BDDFFF)
-
