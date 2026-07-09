@@ -4,7 +4,7 @@
 - 🤵 17 Years old
 - 🔭 Engaging with:
  	- <img src="https://i.ibb.co/bWsWGMh/fivem-logo.png" width="13"> [FiveM](https://fivem.net) 
-	- and much more...
+    - <img src="https://cdn.simpleicons.org/blender" width="13"> [Blender](https://www.blender.org)
 - 🗨️ Languages: 
     - <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="12"> English
     - <img src="https://hatscripts.github.io/circle-flags/flags/il.svg" width="12"> Hebrew
