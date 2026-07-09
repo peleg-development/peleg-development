@@ -1,11 +1,11 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1500&random=false&width=435&height=30&lines=Hi!++I'm+Peleg+%F0%9F%91%8B%F0%9F%8F%BB;I'm+a+Junior+Software+Developer+%F0%9F%9A%80;Feel+free+to+contact+me+%F0%9F%A4%9D)
 
 - 👋 Hi, I’m @Peleg
-- 🤵 17 Years old
+- 🤵 18 Years old
 - 🔭 Engaging with:
  	- <img src="https://i.ibb.co/bWsWGMh/fivem-logo.png" width="13"> [FiveM](https://fivem.net) 
     - <img src="https://cdn.simpleicons.org/blender" width="13"> [Blender](https://www.blender.org)
-    - <img src="https://cdn.simpleicons.org/unrealengine" width="13"> [Unreal Engine](https://www.unrealengine.com)
+    - <img src="https://cdn.simpleicons.org/unrealengine/white" width="13"> [Unreal Engine](https://www.unrealengine.com)
 - 🗨️ Languages: 
     - <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="12"> English
     - <img src="https://hatscripts.github.io/circle-flags/flags/il.svg" width="12"> Hebrew
