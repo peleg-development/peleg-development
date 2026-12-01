@@ -3,8 +3,9 @@
 - 👋 Hi, I’m @Peleg
 - 🤵 18 Years old
 - 🔭 Engaging with:
- 	- <img src="https://i.ibb.co/bWsWGMh/fivem-logo.png" width="13"> [FiveM](https://fivem.net) 
+    - <img src="https://i.ibb.co/bWsWGMh/fivem-logo.png" width="13"> [FiveM](https://fivem.net)
     - <img src="https://cdn.simpleicons.org/blender" width="13"> [Blender](https://www.blender.org)
+    - <img src="https://cdn.simpleicons.org/houdini" width="13"> [Houdini](https://www.sidefx.com)
     - <img src="https://cdn.simpleicons.org/unrealengine/white" width="13"> [Unreal Engine](https://www.unrealengine.com)
 - 🗨️ Languages: 
     - <img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="12"> English
